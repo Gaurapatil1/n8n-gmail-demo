@@ -1,0 +1,65 @@
+{
+  "name": "Email Demo Workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "34de10c1-795d-484f-a532-0d67c4ecab50",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "sendTo": "gp729055@gmail.com",
+        "subject": "Daily task update",
+        "emailType": "text",
+        "message": "Learning backend express.js",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        208,
+        0
+      ],
+      "id": "5519ffdb-ee54-4367-a6f5-99054e411a3d",
+      "name": "Send a message",
+      "webhookId": "6693bade-af89-4e5d-a3e8-58d5d2b284fc",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "2Nq3kfCaywvsOafB",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "bc57989e-3a29-42b2-8179-157fad2e3c18",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "14810a194dfb91e8189b8bb063eb7f3b598bab16e59622dec734adc792555a11"
+  },
+  "id": "LRcM4VbZ9YegaizE",
+  "tags": []
+}
